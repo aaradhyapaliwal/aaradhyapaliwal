@@ -10,6 +10,19 @@
 ## 📌 About Me
 - B.Tech CSE student at KIIT (CGPA 8.79/10) who builds cross-platform Flutter apps and machine learning systems in Python and PyTorch, with 2 deployed Flutter apps, 2 ML / research projects, 3 UiPath automation solutions and 2 internships in AI/ML and data management. Strong foundation in data structures, algorithms and object-oriented programming; 3rd place at the Ignithon Hackathon. Seeking a Flutter / Mobile, AI/ML, Software Development or Full-Stack internship.
 
+- 🔭 I’m currently working on [Airport-Collision-Model](https://github.com/aaradhyapaliwal/Airport-Collision-Model)
+
+- 🌱 I’m currently learning **AI/ML**
+
+- 👯 I have completed [Nasa-anomaly-detection](https://github.com/aaradhyapaliwal/Nasa-anomaly-detection) , [AeroHub](https://github.com/aaradhyapaliwal/AeroHub) , [RPA Agents](https://github.com/aaradhyapaliwal/RPA-Agents)
+
+- 👨‍💻 All of my projects are available at [https://github.com/aaradhyapaliwal](https://github.com/aaradhyapaliwal)
+
+- 💬 Ask me about **Aerospace & AI/ML**
+
+- 📄 Know about my experiences [https://docs.google.com/document/d/1XNRmSkW0SuUiieIGLcAshIQFm_yEnMMM/edit?usp=sharing&ouid=108775092495211685485&rtpof=true&sd=true](https://docs.google.com/document/d/1XNRmSkW0SuUiieIGLcAshIQFm_yEnMMM/edit?usp=sharing&ouid=108775092495211685485&rtpof=true&sd=true)
+
+- ⚡ Fun fact **I have been a professional cyclist & I love F1.**
 
 ## 🧠 My Focus Areas
 - AI/ML
