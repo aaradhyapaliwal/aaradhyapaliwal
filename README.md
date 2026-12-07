@@ -23,8 +23,6 @@
 <p align="center">
   <img src="https://trophy.ryglcloud.net/?username=aaradhyapaliwal&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Aaradhya Paliwal's GitHub Trophies" />
 </p>
-<p align="center">
-</p>
 <div align="center">
   <img src="profile-3d-city.svg" alt="3D City" width="100%" />
 </div>
@@ -69,13 +67,9 @@
   <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/aaradhyapaliwal">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=aaradhyapaliwal&langs_count=8&layout=compact&theme=radical&border_radius=10" />
-  </a>
-</p>
-<br/> 
-
+  ![Top language](https://stats.pphat.top/languages?username=aaradhyapaliwal) 
+<br/>
+  
 ## 🔗 Connect with Me
 <p align="center">
   <a href="mailto:aaradhyapaliwal100@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Aaradhya Paliwal's Email"/></a>&nbsp;&nbsp;
