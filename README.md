@@ -1,4 +1,6 @@
+<p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Aaradhya%20Paliwal&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Computer%20Science%20Undergraduate%20%7C%20Flutter%20%2F%20Full-Stack%20%2F%20AI-ML%20Developer&descSize=18&descAlignY=55&textBg=false"/>
+</p>  
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Per%20Aspera%20Ad%20Astra" alt="Typing introduction" />
