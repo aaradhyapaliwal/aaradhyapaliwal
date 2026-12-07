@@ -67,17 +67,12 @@
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
   <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;
   <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
-
 </p>
 
 <p align="center">
-  <a href="https://github.com/aaradhyapaliwal">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=aaradhyapaliwal&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
-
 ![Top language](https://stats.pphat.top/languages?username=aaradhyapaliwal)
 <br/>
+</p>  
 
 ## 🔗 Connect with Me
 <p align="center">
