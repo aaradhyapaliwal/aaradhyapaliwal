@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Per%20Aspera%20Ad%20Astra" alt="Typing introduction" />
 </p>
-<img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" alt="Banner" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - B.Tech CSE student at KIIT (CGPA 8.79/10) who builds cross-platform Flutter apps and machine learning systems in Python and PyTorch, with 2 deployed Flutter apps, 2 ML / research projects, 3 UiPath automation solutions and 2 internships in AI/ML and data management. Strong foundation in data structures, algorithms and object-oriented programming; 3rd place at the Ignithon Hackathon. Seeking a Flutter / Mobile, AI/ML, Software Development or Full-Stack internship.
@@ -27,6 +27,11 @@
   <img src="profile-3d-city.svg" alt="3D City" width="100%" />
 </div>
 
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=aaradhyapaliwal">
+    <img src="https://komarev.com/ghpvc/?username=aaradhyapaliwal&label=Profile%20views&color=00FFFF&style=flat-square" alt="aaradhyapaliwal's profile views" />
+  </a>
+</p>
 
 ## 🛠️ Languages & Tools
 
