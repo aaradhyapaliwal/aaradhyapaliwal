@@ -3,13 +3,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Per%20Aspera%20Ad%20Astra" alt="Typing introduction" />
 </p>
-
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=aaradhyapaliwal">
-    <img src="https://komarev.com/ghpvc/?username=aaradhyapaliwal&label=Profile%20views&color=00FFFF&style=flat-square" alt="aaradhyapaliwal's profile views" />
-  </a>
-</p>
-
 <img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
